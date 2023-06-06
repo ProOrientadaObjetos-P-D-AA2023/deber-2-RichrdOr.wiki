@@ -40,10 +40,10 @@ Para acceder a los métodos y propiedades de un objeto, Python utiliza una sinta
 
 ## Bibliografia: 
 
-9. Clases. (n.d.). Python Documentation. Recuperado el Mayo 8, 2023, de https://docs.python.org/es/3/tutorial/classes.html 
+9. Clases. (n.d.). Python Documentation. Obtenido el Mayo 8, 2023, de https://docs.python.org/es/3/tutorial/classes.html 
 
 
-Clases. (n.d.). Tutorial de Python. Recuperado el Mayo 8, 2023, de https://tutorial.recursospython.com/clases/ 
+Clases. (n.d.). Tutorial de Python. Obtenido el Mayo 8, 2023, de https://tutorial.recursospython.com/clases/ 
 
 
 Python para todos: Diferencia entre método y función. (2020, May 13). Think Big. https://empresas.blogthinkbig.com/python-para-todos-metodo-vs-funcion/ 
